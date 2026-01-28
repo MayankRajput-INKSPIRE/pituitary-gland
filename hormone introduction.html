@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Box Slide Presentation</title>
+
+<style>
+/* FULL SCREEN BACKGROUND DESIGN */
+body{
+    margin:0;
+    font-family:Arial;
+    height:100vh;
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* MAIN BOX */
+#box{
+    width:90%;
+    height:85%;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    position:relative;
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* SLIDES */
+.slide{
+    width:100%;
+    height:100%;
+    position:absolute;
+    top:100%;
+    left:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:35px;
+    transition:0.6s;
+}
+
+/* ACTIVE SLIDE */
+.active{
+    top:0;
+}
+
+/* BUTTON */
+button{
+    position:absolute;
+    bottom:15px;
+    right:15px;
+    padding:10px 20px;
+    border:none;
+    background:#2575fc;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+}
+.open-btn {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: blue;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+<div id="box">
+
+    <div class="slide active">
+<p>
+*Hormones are the body's chemical messengers.<br><br>
+* They are powerful signaling molecules produced by specialized glands and organs that travel through your bloodstream to tell different parts of your body what to do and when to do it.<p>
+</div>
+<div class="slide">
+<p>1. How They Work: The "Lock and Key" System<br>
+*Hormones circulate throughout your entire body, but they don't affect every cell. <br>
+*They only act on target cells that have the right receptors.<br>
+*The Lock: The receptor on the cell's surface or inside the cell.<br>
+
+*The Key: The hormone molecule. If the "key" fits the "lock," the cell receives the message and performs a specific action, such as growing, releasing energy, or absorbing nutrients.<br></p>
+</div>
+<div class="slide">
+<p>
+2. Major Functions:-<br>
+*Hormones are responsible for nearly every major process in your body, including:<br>
+
+*Metabolism: Controlling how your body converts food into energy (e.g., Insulin).<br>
+
+*Growth: Stimulating the development of bones and muscles (e.g., Growth Hormone).<br>
+
+*Homeostasis: Maintaining a stable internal environment, like body temperature and blood pressure.<br>
+
+*Reproduction: Managing sexual development and fertility (e.g., Estrogen and Testosterone).<br>
+
+*Mood & Sleep: Regulating your emotions and sleep-wake cycles (e.g., Melatonin and Cortisol).<br></p>
+</div>
+<div class="slide">
+<p>
+3. The Endocrine System:-<br>
+*The network of glands that produce these hormones is called the endocrine system.<br>
+* Unlike other glands (like sweat glands), endocrine glands are ductless, meaning they secrete hormones directly into the blood.</p>
+</div>
+<div class="slide">
+<p>
+4. Precision and Balance:-<br>
+*Hormones are incredibly potent.<br>
+* It takes only a tiny amount (often measured in billionths of a gram) to trigger a massive change in the body.<br>
+* Because of this, the body uses feedback loops—if a hormone level gets too high, the brain sends a signal to the gland to stop production, similar to how a thermostat controls a heater.</p>
+
+<div class="next topic">
+  <button class="open-btn" onclick="openPage('some hormone explanation.html')">NEXT TOPIC</button>
+
+</div>
+</div>
+
+
+
+ <button onclick="nextSlide()">Next ↓</button
+
+</div>
+
+
+
+<script>
+let slides=document.querySelectorAll(".slide");
+let index=0;
+
+function nextSlide(){
+
+slides[index].style.top="-100%";
+
+index++;
+
+if(index>=slides.length){
+    index=0;
+    slides.forEach(s=>{
+        s.style.top="100%";
+    });
+}
+
+slides[index].classList.add("active");
+slides[index].style.top="0";
+}
+function openPage(page) {
+    window.location.href = page;
+}
+
+</script>
+
+</body>
+</html>
+
+

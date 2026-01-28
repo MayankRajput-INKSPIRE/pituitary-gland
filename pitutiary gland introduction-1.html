@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Box Slide Presentation</title>
+
+<style>
+/* FULL SCREEN BACKGROUND DESIGN */
+body{
+    margin:0;
+    font-family:Arial;
+    height:100vh;
+    background:linear-gradient(135deg,#6a11cb,#2575fc);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* MAIN BOX */
+#box{
+    width:90%;
+    height:85%;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    position:relative;
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* SLIDES */
+.slide{
+    width:100%;
+    height:100%;
+    position:absolute;
+    top:100%;
+    left:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:35px;
+    transition:0.6s;
+}
+
+/* ACTIVE SLIDE */
+.active{
+    top:0;
+}
+
+/* BUTTON */
+button{
+    position:absolute;
+    bottom:15px;
+    right:15px;
+    padding:10px 20px;
+    border:none;
+    background:#2575fc;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+}
+.open-btn {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: blue;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="box">
+
+    <div class="slide active">
+<p>INTRODUCTION:-<br><br>
+*The pituitary gland or hypophysis is an endocrine gland in humans.<br>
+* The pituitary gland is located at the base of the brain, protruding off the bottom of the hypothalamus.<br>
+* The pituitary gland and the hypothalamus control much of the body's endocrine system and is in charge of making several essential hormones.<br> 
+*The human pituitary gland is oval shaped.<br></p>
+<img src="pitutiary gland 1.jpeg">
+</div>
+<div class="slide">
+
+<p>The pituitary gland (PG) is a small bean-shaped organ located at the base of the brain. It was termed the
+“master gland” because of the numerous hormones that emanate from it and help to regulate vital functions
+such as the growth of various tissues, blood pressure, and reproduction. It is located in the sella turcica, which is the saddle-like bony formation on the upper surface of the body of the sphenoid. The PG consists of the
+anterior pituitary lobe (or adenohypophysis), the intermediate lobe, and the posterior pituitary lobe (or
+neurohypophysis).<br>
+During the fourth week of gestation, Rathke’s pouch originates from the roof of the stomodeum. It proliferates to produce the pars distalis (anterior pituitary), the pars intermedia (intermediate lobe), and the pars tuberalis . Furthermore, between the fifth and sixth week of gestation, the diencephalon neuroectoderm produces
+the median eminence, the infundibular stem, and the pars nervosa<br>
+The PG is a pea-sized gland that sits in the hypophyseal fossa of the sphenoid bone and is surrounded by the
+sella turcica, covered by the dural fold (diaphragma sellae) . In humans, it comprises two main lobes,anterior and posterior, with the intermediate lobe joining them together.</p>
+</div>
+<div class="slide">
+<p>
+GROWTH RATE OF PITUITARY GLAND<br>
+<img src="size.jpg" style="width:60%;height:60%">
+</p>
+</div>
+    <div class="slide">
+        <p>*A gland is a cell or an organ in an animal's body that produces and secretes different substances that the organism needs, either into the bloodstream or into a body cavity or outer surface.<br><br>
+ *There are two types of gland, each with a different method of secretion. Endocrine glands are ductless and secrete their
+products, hormones, directly into the bloodstream. Exocrine glands secrete their products through a duct into a
+<abbr title="A body cavity is a fluid-filled space within an animal's body that houses and protects internal organs, providing cushioning and room for their function and growth, with major examples in humans being the dorsal (brain, spine) and ventral (thoracic, abdominopelvic) cavities, separated by membranes like the diaphragm.">body cavity </abbr>or <abbr title= "outer surface in exocrine glands refers to the body's external skin or internal epithelial linings (like the digestive tract) where secretions are released via ducts, distinguishing them from endocrine glands that secrete into the blood; examples include sweat glands releasing onto skin, salivary glands into the mouth, and goblet cells secreting mucus onto the gut lining. These glands feature a secretory part (acinus) and a duct, transporting substances like sweat, saliva, or digestive enzymes to the surface, with secretion methods like merocrine (exocytosis) or holocrine (cell lysis).">outer surface.</abbr>
+  
+<div class="next topic">
+  <button class="open-btn" onclick="openPage('anatomy.html')">NEXT TOPIC</button>
+</div>
+  
+
+</div>
+
+
+
+    <button onclick="nextSlide()">Next ↓</button>
+
+</div>
+
+
+<script>
+let slides=document.querySelectorAll(".slide");
+let index=0;
+
+function nextSlide(){
+
+slides[index].style.top="-100%";
+
+index++;
+
+if(index>=slides.length){
+    index=0;
+    slides.forEach(s=>{
+        s.style.top="100%";
+    });
+}
+
+slides[index].classList.add("active");
+slides[index].style.top="0";
+}
+function openPage(page) {
+    window.location.href = page;
+}
+
+
+</script>
+
+</body>
+</html>

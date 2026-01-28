@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Box Slide Presentation</title>
+
+<style>
+/* FULL SCREEN BACKGROUND DESIGN */
+body{
+    margin:0;
+    font-family:Arial;
+    height:100vh;
+    background:linear-gradient(135deg,#6a11cb,#2575fc);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* MAIN BOX */
+#box{
+    width:90%;
+    height:85%;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    position:relative;
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* SLIDES */
+.slide{
+    width:100%;
+    height:100%;
+    position:absolute;
+    top:100%;
+    left:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:35px;
+    transition:0.6s;
+}
+
+/* ACTIVE SLIDE */
+.active{
+    top:0;
+}
+
+/* BUTTON */
+button{
+    position:absolute;
+    bottom:15px;
+    right:15px;
+    padding:10px 20px;
+    border:none;
+    background:#2575fc;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+}
+.open-btn {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: blue;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+<div id="box">
+
+    <div class="slide active">
+<p>This is the anatomy imge of pitutiary gland
+<img src="anatomy image.jpg" style="width:60%;height:65%">
+</p>
+</div>
+<div class="slide">
+<p>Your pituitary gland is divided into two main sections: <br>
+*The anterior pituitary (front lobe) :-<br>
+             The anterior lobe (adenohypophysis) is the glandular part that produces and secretes several hormones.<br><br>
+* The  posterior pituitary (back lobe) :-<br>
+          The posterior lobe (neurohypophysis) secretes hormones produced in the hypothalamus<br></br>
+
+Both lobes have different origins and they are both controlled by the hypothalamus through a stalk of blood
+</div>
+<div class="slide">
+<p>1. Hypothalamus (The CEO):-<br>
+This is the "Control Center" of your brain that monitors everything from hunger to temperature and tells the pituitary gland exactly what to do.<br>
+
+2. Pituitary Stalk (The Bridge):-<br>
+This is a tiny "Communication Cable" made of blood vessels and nerves that carries orders from the brain down to the gland.
+vessels and nerves called the pituitary stalk (also known as infundibulum). It sits in a protective bony enclosure called the sella turcica. <br>
+
+3. Sella Turcica (The Helmet):-<br>
+This is a protective, saddle-shaped "Bone Pocket" in your skull that keeps the tiny, delicate pituitary gland safe from harm.
+</div>
+<div class="slide">
+<h1>MORPHOMETRY OF PITUTIARY GLAND:-</h1><br>
+<p style="font-size:150%;">The height of the pituitary gland ranges from 5.3 to 7.0 mm & about 1 cm in diameter, 0.5–1 gram (0.018–0.035 oz) in weight on average, and about the size of a kidney bean.</p>
+
+<div class="next topic">
+  <button class="open-btn" onclick="openPage('hypothulus and chromosome.html')">NEXT TOPIC</button>
+</div>
+</div>
+
+
+
+ <button onclick="nextSlide()">Next ↓</button
+
+</div>
+
+<script>
+let slides=document.querySelectorAll(".slide");
+let index=0;
+
+function nextSlide(){
+
+slides[index].style.top="-100%";
+
+index++;
+
+if(index>=slides.length){
+    index=0;
+    slides.forEach(s=>{
+        s.style.top="100%";
+    });
+}
+
+slides[index].classList.add("active");
+slides[index].style.top="0";
+}
+function openPage(page) {
+    window.location.href = page;
+}
+
+</script>
+
+</body>
+</html>

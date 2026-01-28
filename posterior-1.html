@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Box Slide Presentation</title>
+
+<style>
+/* FULL SCREEN BACKGROUND DESIGN */
+body{
+    margin:0;
+    font-family:Arial;
+    height:100vh;
+    background:linear-gradient(135deg,#6a11cb,#2575fc);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* MAIN BOX */
+#box{
+    width:90%;
+    height:85%;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    position:relative;
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* SLIDES */
+.slide{
+    width:100%;
+    height:100%;
+    position:absolute;
+    top:100%;
+    left:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:35px;
+    transition:0.6s;
+}
+
+/* ACTIVE SLIDE */
+.active{
+    top:0;
+}
+
+/* BUTTON */
+button{
+    position:absolute;
+    bottom:15px;
+    right:15px;
+    padding:10px 20px;
+    border:none;
+    background:#2575fc;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+}
+.open-btn {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: blue;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+<div id="box">
+
+    <div class="slide active">
+<p>IMAGE OF POSTERIOR PITUITARY GLAND <br>
+<img src="posterior image.jpg" style="width:50%;height:60%;">
+</p>
+</div>
+<div class="slide">
+1. It is a "Storage Facility":-<br>
+Unlike most glands, the posterior pituitary does not actually manufacture hormones. <br>
+Instead:<br>
+
+The Hypothalamus (a region in your brain) produces the hormones.<br>
+
+The Pituitary Stalk acts as a tunnel. Hormones travel down nerve fibers from the brain to the posterior lobe.<br>
+
+Storage: The hormones are stored in the posterior pituitary until your body needs them.<br>
+</div>
+<div class="slide">
+2. The Two Main Hormones<br>
+It releases only two primary hormones into your bloodstream:<br>
+
+Antidiuretic Hormone (ADH / Vasopressin): This is your body's "water manager." It tells your kidneys to hold onto water instead of peeing it out, which prevents dehydration and keeps your blood pressure stable.<br>
+
+Oxytocin: Often called the "bonding hormone," it triggers uterine contractions during childbirth and the release of milk during breastfeeding. It also plays a role in social trust and emotional bonding.<br>
+
+</div>
+<div class="slide">
+3. Direct Nerve Control<br>
+Because the posterior pituitary is made of neural tissue (it’s essentially an extension of your brain), it reacts very quickly.<br>
+ When the hypothalamus detects a change—like you being thirsty or a baby crying—it sends an electrical signal down those nerve fibers to trigger an immediate hormone release.
+</div>
+<div class="slide">
+<p>STRUCTURE OF HORMONE
+<img src="structure of hormone 1.jpg" style="width:60%;height:60%;">
+</p>
+</div>
+<div class="slide">
+<img src="structure of hormone 8.png" style="width:60%;height:60%;">
+
+
+<div class="next topic">
+  <button class="open-btn" onclick="openPage('anterior.html')">NEXT TOPIC</button>
+
+</div>
+</div>
+
+
+
+ <button onclick="nextSlide()">Next ↓</button
+
+</div>
+
+
+
+<script>
+let slides=document.querySelectorAll(".slide");
+let index=0;
+
+function nextSlide(){
+
+slides[index].style.top="-100%";
+
+index++;
+
+if(index>=slides.length){
+    index=0;
+    slides.forEach(s=>{
+        s.style.top="100%";
+    });
+}
+
+slides[index].classList.add("active");
+slides[index].style.top="0";
+}
+function openPage(page) {
+    window.location.href = page;
+}
+
+</script>
+
+</body>
+</html>

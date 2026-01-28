@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Box Slide Presentation</title>
+
+<style>
+/* FULL SCREEN BACKGROUND DESIGN */
+body{
+    margin:0;
+    font-family:Arial;
+    height:100vh;
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* MAIN BOX */
+#box{
+    width:90%;
+    height:85%;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    position:relative;
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* SLIDES */
+.slide{
+    width:100%;
+    height:100%;
+    position:absolute;
+    top:100%;
+    left:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:35px;
+    transition:0.6s;
+}
+
+/* ACTIVE SLIDE */
+.active{
+    top:0;
+}
+
+/* BUTTON */
+button{
+    position:absolute;
+    bottom:15px;
+    right:15px;
+    padding:10px 20px;
+    border:none;
+    background:#2575fc;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+
+</style>
+</head>
+<body>
+<div id="box">
+<div class="slide active">
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse:collapse; width:100%; font-family:Arial, sans-serif; font-size:14px;">
+  
+  <tr style="background-color:#f2f2f2; text-align:center; font-weight:bold;">
+    <td>Hormone</td>
+    <td>Other names</td>
+    <td>Symbol(s)</td>
+    <td>Structure</td>
+    <td>Secretory cells</td>
+    <td>Staining</td>
+    <td>Target</td>
+    <td>Effect</td>
+  </tr>
+
+  <tr>
+    <td>Adrenocorticotropic hormone</td>
+    <td>Corticotropin</td>
+    <td>ACTH</td>
+    <td>Polypeptide</td>
+    <td>Corticotrophs</td>
+    <td>Basophil</td>
+    <td>Adrenal gland</td>
+    <td>Secretion of glucocorticoid, mineralocorticoid and androgens</td>
+  </tr>
+
+  <tr>
+    <td>Thyroid-stimulating hormone</td>
+    <td>Thyrotropin</td>
+    <td>TSH</td>
+    <td>Glycoprotein</td>
+    <td>Thyrotrophs</td>
+    <td>Basophil</td>
+    <td>Thyroid gland</td>
+    <td>Secretion of thyroid hormones</td>
+  </tr>
+
+  <tr>
+    <td>Follicle-stimulating hormone</td>
+    <td>-</td>
+    <td>FSH</td>
+    <td>Glycoprotein</td>
+    <td>Gonadotrophs</td>
+    <td>Basophil</td>
+    <td>Gonads</td>
+    <td>Growth of reproductive system</td>
+  </tr>
+
+  <tr>
+    <td>Luteinizing hormone</td>
+    <td>Lutropin</td>
+    <td>LH, ICSH</td>
+    <td>Glycoprotein</td>
+    <td>Gonadotrophs</td>
+    <td>Basophil</td>
+    <td>Gonads</td>
+    <td>Sex hormone production</td>
+  </tr>
+
+  <tr>
+    <td>Growth hormone</td>
+    <td>Somatotropin</td>
+    <td>GH, STH</td>
+    <td>Polypeptide</td>
+    <td>Somatotrophs</td>
+    <td>Acidophil</td>
+    <td>Liver, adipose tissue</td>
+    <td>Promotes growth; lipid and carbohydrate metabolism</td>
+  </tr>
+
+  <tr>
+    <td>Prolactin</td>
+    <td>Lactotropin</td>
+    <td>PRL</td>
+    <td>Polypeptide</td>
+    <td>Lactotrophs</td>
+    <td>Acidophil</td>
+    <td>Ovaries, mammary glands, testes, prostate</td>
+    <td>Secretion of estrogens/progesterone; lactation; spermatogenesis; prostatic hyperplasia</td>
+  </tr>
+
+</table>
+</div>
+   <div class="slide">
+<table border="1" cellpadding="8" cellspacing="0"
+       style="border-collapse:collapse; width:100%; font-family:Arial, sans-serif; font-size:14px;">
+
+  <tr style="background-color:#f2f2f2; font-weight:bold; text-align:center;">
+    <td>Hormone</td>
+    <td>Other names</td>
+    <td>Symbol(s)</td>
+    <td>Main targets</td>
+    <td>Effect</td>
+    <td>Source</td>
+  </tr>
+
+  <tr>
+    <td>Oxytocin</td>
+    <td>-</td>
+    <td>OT, OXY</td>
+    <td>Uterus, mammary glands</td>
+    <td>Uterine contractions; lactation</td>
+    <td>Supraoptic and paraventricular nuclei</td>
+  </tr>
+
+  <tr>
+    <td>Vasopressin</td>
+    <td>Arginine vasopressin, antidiuretic hormone</td>
+    <td>VP, AVP, ADH</td>
+    <td>Kidneys and arterioles</td>
+    <td>Stimulates water retention; raises blood pressure by contracting arterioles</td>
+    <td>Supraoptic and paraventricular nuclei</td>
+  </tr>
+
+</table>
+</div>
+<div class="slide">
+<p>
+*MEANING OF STRUCTURE” (simple definition):-<br>
+
+*Structure = the biochemical composition of the hormone (protein type).<br>
+
+*It tells whether the hormone is:<br>
+
+            *polypeptide<br>
+
+            *glycoprotein (protein + carbohydrate)</p>
+</div>
+<div class="slide">
+<h1>SECRETORY CELLS </h1><br>
+<p>Each hormone is released by a specific type of pituitary cell, called a secretory cell.</p>
+</div>
+<div class="slide">
+<p>STAINING<br>
+*Pituitary cells look similar without stains.<br>
+
+*Special dyes help identify different cell types based on how they react to the stain.<br>
+
+*This is mainly a histological (microscopic) classification.
+
+
+</div>
+<div class="slide">
+<h1> EXPLAINED BY ANIRUDH,<br>
+PRESENTED BY AAKAASH .</h1>
+<p>TAKEN FROM CHATGPT,GEMINI ,PINTREST AND NEWSPAPER ARTICLE ect.
+                                   </p>
+</div>
+    
+<button onclick="nextSlide()">Next ↓</button
+
+</div>
+
+
+
+<script>
+let slides=document.querySelectorAll(".slide");
+let index=0;
+
+function nextSlide(){
+
+slides[index].style.top="-100%";
+
+index++;
+
+if(index>=slides.length){
+    index=0;
+    slides.forEach(s=>{
+        s.style.top="100%";
+    });
+}
+
+slides[index].classList.add("active");
+slides[index].style.top="0";
+}
+
+</script>
+
+</body>
+</html>

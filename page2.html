@@ -1,0 +1,69 @@
+<!doctype html>
+<html>
+<head>
+<style>
+#open-btn01 {
+    position: absolute;
+    bottom: 575px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: red;
+    color: white;
+    padding: 50px 600px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+#open-btn02{
+    position: absolute;
+    bottom: 350px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: red;
+    color: white;
+    padding: 50px 600px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+#open-btn03{
+    position: absolute;
+    bottom: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: red;
+    color: white;
+    padding: 50px 600px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+
+
+</style>
+<body>
+
+<div class="hormone">
+ <div id="open-btn01"> 
+<button class="open-btn" onclick="openPage('hormone introduction.html')"><h1 style="font-size:150%;">INRODUCTION</h1></button>
+</div>
+<div id="open-btn02">
+<button class="open-btn" onclick="openPage('some hormone explanation.html')"><h1 style="font-size:150%;">SOME HORMONE EXPLANATION</h1></button>
+</div>
+
+<div id="open-btn03">
+<button class="open-btn" onclick="openPage('explanation in table form.html')"><h1 style="font-size:150%;">EXPLANATION IN TABLE FORM</h1></button>
+</div>
+
+
+</div>
+
+<script>
+function openPage(page) {
+    window.location.href = page;
+}
+
+</script>
+</body>
+</html>

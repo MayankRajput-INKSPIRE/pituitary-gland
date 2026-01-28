@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Box Slide Presentation</title>
+
+<style>
+/* FULL SCREEN BACKGROUND DESIGN */
+body{
+    margin:0;
+    font-family:Arial;
+    height:100vh;
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* MAIN BOX */
+#box{
+    width:90%;
+    height:85%;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    position:relative;
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* SLIDES */
+.slide{
+    width:100%;
+    height:100%;
+    position:absolute;
+    top:100%;
+    left:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:35px;
+    transition:0.6s;
+}
+
+/* ACTIVE SLIDE */
+.active{
+    top:0;
+}
+
+/* BUTTON */
+button{
+    position:absolute;
+    bottom:15px;
+    right:15px;
+    padding:10px 20px;
+    border:none;
+    background:#2575fc;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+}
+.open-btn {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: blue;
+    color: white;
+    padding: 10px 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+<div id="box">
+
+ 
+
+ <div class="slide active">
+<p>
+
+1.Somatotropes:<br>
+* specialized cells in the anterior pituitary gland that produce and secrete Growth Hormone (GH), also called somatotropin, which is crucial for growth, cell reproduction, and metabolism. <br>
+*They are stimulated by GHRH from the hypothalamus and inhibited by somatostatin, playing a key role in development, but overactivity can lead to conditions like gigantism.</p>
+</div>
+<div class="slide">
+<p>2.Corticotropes:<br>
+ * specialized cells in the anterior pituitary gland that produce and release Adrenocorticotropic Hormone (ACTH), a key hormone in the body's stress response via the Hypothalamic-Pituitary-Adrenal (HPA) axis.<br>
+* Stimulated by the hypothalamus, they secrete ACTH, which then tells the adrenal glands (atop the kidneys) to release cortisol, regulating stress, metabolism, and immune response.</p>
+</div>
+<div class="slide">
+<p>
+3.Thyrotropes:<br>
+ *specialized endocrine cells in the anterior pituitary gland that produce and secrete Thyroid-Stimulating Hormone (TSH), which regulates the thyroid gland's release of thyroid hormones (T3/T4).<br>
+* Triggered by the hypothalamus's TRH (Thyrotropin-Releasing Hormone), these cells are crucial for controlling metabolism, though research shows they can sometimes co-secrete other hormones like growth hormone (GH) under certain conditions. </p>
+</div>
+<div class="slide">
+<p>
+
+
+4.Gonadotropes:<br>
+ *specialized endocrine cells in the anterior pituitary gland that produce and secrete hormones called gonadotropins, primarily Follicle-Stimulating Hormone (FSH) and Luteinizing Hormone (LH), which are crucial for regulating reproductive functions like gamete development (sperm/eggs) and sex hormone production in the gonads (testes/ovaries). <br>
+*These cells respond to signals from the hypothalamus, particularly Gonadotropin-Releasing Hormone (GnRH), to control the reproductive axis.</p>
+</div>
+<div class="slide">
+<p>
+
+5.Lactotropes:<br>
+  *Lactotropes (or prolactin cells) are specialized endocrine cells in the anterior pituitary gland responsible for producing and secreting prolactin, a hormone crucial for lactation, immune function, and reproduction. <br>
+*These cells are dynamic, increasing significantly during pregnancy to support mammary development, undergoing programmed cell death (apoptosis) post-lactation to return to normal levels, and even showing regenerative capabilities from stem cells. <br>
+*Their development and function are influenced by hormones like estrogen and paracrine signals from other pituitary cells, and they can be identified by their distinct morphology and prolactin content.
+</div>
+<div class="slide">
+
+<p>
+These hormones are released from the posterior pituitary under the influence of the hypothalamus.<br>
+ADH(Antidiuretic Hormone):
+  This hormone is also called vasopressin, is a crucial brain-produced hormone released by the pituitary gland that regulates body water balance, constricts blood vessels to control blood pressure, and tells the kidneys how much water to reabsorb or excrete, preventing dehydration by reducing urine output when water levels are low.<br>
+
+
+Oxytocin:
+
+ This is a hormone and also a neurotransmitter, often called the "love hormone," produced in the hypothalamus and released by the pituitary gland, crucial for childbirth (uterine contractions) and breastfeeding (milk letdown), while also promoting social bonding, trust, empathy, and sexual arousal in both sexes, influencing attachment and mood by binding to receptors in the brain and body. It's used medically to induce labor and manage bleeding, but its functions extend to social behavior, decreasing fear, and facilitating positive emotions
+
+
+
+<div class="next page">
+<button class="open-btn" onclick="openPage('explanation in table form.html')">NEXT TOPIC</button>
+</div>
+</div>
+
+
+
+ <button onclick="nextSlide()">Next ↓</button
+
+</div>
+
+
+
+<script>
+let slides=document.querySelectorAll(".slide");
+let index=0;
+
+function nextSlide(){
+
+slides[index].style.top="-100%";
+
+index++;
+
+if(index>=slides.length){
+    index=0;
+    slides.forEach(s=>{
+        s.style.top="100%";
+    });
+}
+
+slides[index].classList.add("active");
+slides[index].style.top="0";
+}
+function openPage(page) {
+    window.location.href = page;
+}
+
+</script>
+
+</body>
+</html>
